@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="7" time="4.491">
+  <testsuite name="Toolshop API / TS-01 Consultar Productos" id="690aaf0a-057f-4922-bdd9-50243023d272" timestamp="2026-12-14T04:13:24.257Z" tests="2" failures="0" errors="0" time="0.679">
+    <testcase name="Status code is 200" time="0.679" classname="ToolshopApiTs01ConsultarProductos"/>
+    <testcase name="La respuesta contiene la información esperada" time="0.679" classname="ToolshopApiTs01ConsultarProductos"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-02 Consultar detalle de producto" id="266ef53b-6c66-4e91-b602-f2f44967dfbe" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="1" errors="0" time="0.641">
+    <testcase name="Status code is 200" time="0.641" classname="ToolshopApiTs02ConsultarDetalleDeProducto">
+      <failure type="AssertionFailure" message="expected response to have status code 200 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 Consultar detalle de producto.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected response to have status code 200 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 200 but got 404
+   at Object.eval sandbox-script.js:1:2).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-03 Consultar categorias" id="ad6bf8ba-2cfd-4d52-b242-95124c1858c2" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="0" errors="0" time="0.597">
+    <testcase name="Status code is 200" time="0.597" classname="ToolshopApiTs03ConsultarCategorias"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-04 Consultar marcas" id="f241c2c9-b604-4fe8-b008-bf76f3d098e6" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="0" errors="0" time="0.625">
+    <testcase name="Status code is 200" time="0.625" classname="ToolshopApiTs04ConsultarMarcas"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-05 Buscar producto" id="094b1fa9-75f3-40ad-9358-ae7d060f2339" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="0" errors="0" time="0.599">
+    <testcase name="Estatus de respuesta es 200" time="0.599" classname="ToolshopApiTs05BuscarProducto"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-06 Login con credenciales válidas" id="c372c3ee-096d-4aec-a1e4-2694d050e0e1" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="0" errors="0" time="0.674">
+    <testcase name="Estatus de respuesta es 200" time="0.674" classname="ToolshopApiTs06LoginConCredencialesValidas"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-07 Login con credenciales incorrectas" id="0bdd3b17-3ab1-40dd-af0e-83c318bdd635" timestamp="2026-12-14T04:13:24.257Z" tests="1" failures="1" errors="0" time="0.676">
+    <testcase name="Estatus de respuesta es 400" time="0.676" classname="ToolshopApiTs07LoginConCredencialesIncorrectas">
+      <failure type="AssertionFailure" message="expected response to have status code 400 but got 401">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07 Login con credenciales incorrectas.]]>
+        <![CDATA[Test description: Estatus de respuesta es 400.]]>
+        <![CDATA[Error message: expected response to have status code 400 but got 401.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 400 but got 401
+   at Object.eval sandbox-script.js:1:7).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

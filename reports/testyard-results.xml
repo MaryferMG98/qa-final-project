@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="8" time="7.933">
+  <testsuite name="TestYard API / TY-01 Consultar Usuarios" id="8e7b4216-0c6e-4bc1-98cd-fc4e83ae90b0" timestamp="2026-12-14T04:12:33.679Z" tests="2" failures="1" errors="0" time="0.632">
+    <testcase name="Status code is 200" time="0.632" classname="TestYardApiTy01ConsultarUsuarios">
+      <failure type="AssertionFailure" message="expected response to have status code 200 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 Consultar Usuarios.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected response to have status code 200 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 200 but got 404
+   at Object.eval sandbox-script.js:1:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta contiene la información esperada" time="0.632" classname="TestYardApiTy01ConsultarUsuarios"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-02 Crear usuario válido" id="40aadb35-7675-49bd-9e0d-7ff8452471e7" timestamp="2026-12-14T04:12:33.679Z" tests="1" failures="1" errors="0" time="1.618">
+    <testcase name="ID de creación" time="1.618" classname="TestYardApiTy02CrearUsuarioValido">
+      <failure type="AssertionFailure" message="expected { message: 'Resource not found' } to have property 'data'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 Crear usuario válido.]]>
+        <![CDATA[Test description: ID de creación.]]>
+        <![CDATA[Error message: expected { message: 'Resource not found' } to have property 'data'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected { message: 'Resource not found' } to have property 'data'
+   at Object.eval sandbox-script.js:1:2).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-03 Consultar Usuario Creado" id="077701d4-c6ad-478d-9307-f7b9de85af88" timestamp="2026-12-14T04:12:33.679Z" tests="1" failures="1" errors="0" time="0.610">
+    <testcase name="Status code is 200" time="0.610" classname="TestYardApiTy03ConsultarUsuarioCreado">
+      <failure type="AssertionFailure" message="expected response to have status code 200 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 Consultar Usuario Creado.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected response to have status code 200 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 200 but got 404
+   at Object.eval sandbox-script.js:1:3).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-04 Actualizar Usuario" id="2d9b805a-a14d-45bd-bb14-ce9c8cad6820" timestamp="2026-12-14T04:12:33.679Z" tests="1" failures="1" errors="0" time="1.624">
+    <testcase name="Status code is 200" time="1.624" classname="TestYardApiTy04ActualizarUsuario">
+      <failure type="AssertionFailure" message="expected response to have status code 200 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 Actualizar Usuario.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected response to have status code 200 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 200 but got 404
+   at Object.eval sandbox-script.js:1:4).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-05 Eliminar Usuario de Prueba" id="dff4d66f-1c83-473e-8254-cb3e7502b0fd" timestamp="2026-12-14T04:12:33.679Z" tests="1" failures="1" errors="0" time="0.618">
+    <testcase name="Estatus de respuesta es 204" time="0.618" classname="TestYardApiTy05EliminarUsuarioDePrueba">
+      <failure type="AssertionFailure" message="expected response to have status code 204 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 Eliminar Usuario de Prueba.]]>
+        <![CDATA[Test description: Estatus de respuesta es 204.]]>
+        <![CDATA[Error message: expected response to have status code 204 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 204 but got 404
+   at Object.eval sandbox-script.js:1:5).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-06 Consultar Usuario inexistente" id="6c7cd572-e526-4d41-8a99-f61bf4d67c72" timestamp="2026-12-14T04:12:33.679Z" tests="1" failures="0" errors="0" time="1.601">
+    <testcase name="Estatus de respuesta es 404" time="1.601" classname="TestYardApiTy06ConsultarUsuarioInexistente"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-07 Enviar información incompleta" id="59740a0c-b255-4cb8-ac6c-315f17eabb65" timestamp="2026-12-14T04:12:33.679Z" tests="3" failures="2" errors="0" time="0.610">
+    <testcase name="Estatus de respuesta es 400" time="0.610" classname="TestYardApiTy07EnviarInformacionIncompleta">
+      <failure type="AssertionFailure" message="expected response to have status code 400 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 Enviar información incompleta.]]>
+        <![CDATA[Test description: Estatus de respuesta es 400.]]>
+        <![CDATA[Error message: expected response to have status code 400 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 400 but got 404
+   at Object.eval sandbox-script.js:1:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta es JSON" time="0.610" classname="TestYardApiTy07EnviarInformacionIncompleta"/>
+    <testcase name="Valida campos obligatorios vacios" time="0.610" classname="TestYardApiTy07EnviarInformacionIncompleta">
+      <failure type="AssertionFailure" message="expected { message: 'Resource not found' } to have property 'success'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 Enviar información incompleta.]]>
+        <![CDATA[Test description: Valida campos obligatorios vacios.]]>
+        <![CDATA[Error message: expected { message: 'Resource not found' } to have property 'success'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected { message: 'Resource not found' } to have property 'success'
+   at Object.eval sandbox-script.js:3:7).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-08 Consultar perfil sin autenticación" id="72930cd2-b5bc-4d24-b483-6d6db36596c4" timestamp="2026-12-14T04:12:33.679Z" tests="3" failures="1" errors="0" time="0.620">
+    <testcase name="Estatus de respuesta es 401" time="0.620" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion">
+      <failure type="AssertionFailure" message="expected response to have status code 401 but got 404">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 Consultar perfil sin autenticación.]]>
+        <![CDATA[Test description: Estatus de respuesta es 401.]]>
+        <![CDATA[Error message: expected response to have status code 401 but got 404.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response to have status code 401 but got 404
+   at Object.eval sandbox-script.js:1:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta es JSON" time="0.620" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion"/>
+    <testcase name="Respuesta es no autorizado" time="0.620" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion"/>
+  </testsuite>
+</testsuites>

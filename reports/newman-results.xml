@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="15" time="0.000">
+  <testsuite name="TestYard API / TY-01 Consultar Usuarios" id="9f2ff229-4c48-4d4e-8b76-49e213f965f8" timestamp="2026-12-14T04:16:17.320Z" tests="2" failures="2" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="TestYardApiTy01ConsultarUsuarios">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 Consultar Usuarios.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta contiene la información esperada" time="0.000" classname="TestYardApiTy01ConsultarUsuarios">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 Consultar Usuarios.]]>
+        <![CDATA[Test description: La respuesta contiene la información esperada.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:1).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-02 Crear usuario válido" id="c0c02c62-e105-4692-a9cc-389c3ca551c9" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="ID de creación" time="0.000" classname="TestYardApiTy02CrearUsuarioValido">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 Crear usuario válido.]]>
+        <![CDATA[Test description: ID de creación.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:1:2).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-03 Consultar Usuario Creado" id="435c9080-8722-4dbf-8b0a-c83e2d615f73" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="TestYardApiTy03ConsultarUsuarioCreado">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 Consultar Usuario Creado.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:3).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-04 Actualizar Usuario" id="ede18d38-4991-49be-a7a3-dc3f7059e94d" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="TestYardApiTy04ActualizarUsuario">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 Actualizar Usuario.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:4).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-05 Eliminar Usuario de Prueba" id="eee56020-78d9-4165-8415-3b30e6b56952" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 204" time="0.000" classname="TestYardApiTy05EliminarUsuarioDePrueba">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 Eliminar Usuario de Prueba.]]>
+        <![CDATA[Test description: Estatus de respuesta es 204.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:5).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-06 Consultar Usuario inexistente" id="092eb615-c899-403f-bfb1-496bff8fd56c" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 404" time="0.000" classname="TestYardApiTy06ConsultarUsuarioInexistente">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 Consultar Usuario inexistente.]]>
+        <![CDATA[Test description: Estatus de respuesta es 404.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:6).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-07 Enviar información incompleta" id="fad60628-7a46-436f-9004-652af880cf91" timestamp="2026-12-14T04:16:17.320Z" tests="3" failures="3" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 400" time="0.000" classname="TestYardApiTy07EnviarInformacionIncompleta">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 Enviar información incompleta.]]>
+        <![CDATA[Test description: Estatus de respuesta es 400.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta es JSON" time="0.000" classname="TestYardApiTy07EnviarInformacionIncompleta">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 Enviar información incompleta.]]>
+        <![CDATA[Test description: La respuesta es JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="Valida campos obligatorios vacios" time="0.000" classname="TestYardApiTy07EnviarInformacionIncompleta">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 Enviar información incompleta.]]>
+        <![CDATA[Test description: Valida campos obligatorios vacios.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:7).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-08 Consultar perfil sin autenticación" id="70cb3e57-45dc-4835-8a2e-8cb0c9ceac9d" timestamp="2026-12-14T04:16:17.320Z" tests="3" failures="3" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 401" time="0.000" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 Consultar perfil sin autenticación.]]>
+        <![CDATA[Test description: Estatus de respuesta es 401.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta es JSON" time="0.000" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 Consultar perfil sin autenticación.]]>
+        <![CDATA[Test description: La respuesta es JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="Respuesta es no autorizado" time="0.000" classname="TestYardApiTy08ConsultarPerfilSinAutenticacion">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 Consultar perfil sin autenticación.]]>
+        <![CDATA[Test description: Respuesta es no autorizado.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:8).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-01 Consultar Productos" id="bae1469c-8918-4d4b-8713-3e26a1bf6886" timestamp="2026-12-14T04:16:17.320Z" tests="2" failures="2" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}products
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="ToolshopApiTs01ConsultarProductos">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 Consultar Productos.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="La respuesta contiene la información esperada" time="0.000" classname="ToolshopApiTs01ConsultarProductos">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 Consultar Productos.]]>
+        <![CDATA[Test description: La respuesta contiene la información esperada.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:9).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-02 Consultar detalle de producto" id="5c70025c-5634-4103-95eb-54d5b8d1e750" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}products
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="ToolshopApiTs02ConsultarDetalleDeProducto">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 Consultar detalle de producto.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:10).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-03 Consultar categorias" id="f8622c9f-ebbc-4774-91bb-69337b337e3a" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}categories
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="ToolshopApiTs03ConsultarCategorias">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-03 Consultar categorias.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:11).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-04 Consultar marcas" id="0e07dd04-8ccd-4ac8-80ce-64254cc61bd7" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}brands
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Status code is 200" time="0.000" classname="ToolshopApiTs04ConsultarMarcas">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-04 Consultar marcas.]]>
+        <![CDATA[Test description: Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:12).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-05 Buscar producto" id="51d1a529-32a8-4db3-a26b-b33a8a172d1d" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}products
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 200" time="0.000" classname="ToolshopApiTs05BuscarProducto">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 Buscar producto.]]>
+        <![CDATA[Test description: Estatus de respuesta es 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:13).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-06 Login con credenciales válidas" id="5aed2c24-59dd-40dc-8a50-d9cab6c55c28" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}users
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 200" time="0.000" classname="ToolshopApiTs06LoginConCredencialesValidas">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06 Login con credenciales válidas.]]>
+        <![CDATA[Test description: Estatus de respuesta es 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:14).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-07 Login con credenciales incorrectas" id="26eda5b9-5b7c-43bd-8860-c4f272d00ab3" timestamp="2026-12-14T04:16:17.320Z" tests="1" failures="1" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}users
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="Estatus de respuesta es 400" time="0.000" classname="ToolshopApiTs07LoginConCredencialesIncorrectas">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fdea604c-59fa-420d-9849-9cf4e052bfbf.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07 Login con credenciales incorrectas.]]>
+        <![CDATA[Test description: Estatus de respuesta es 400.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:15).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

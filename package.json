@@ -1,0 +1,13 @@
+{
+  "name": "project-final-maryfer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "newman": "^6.2.3"
+  }
+}
