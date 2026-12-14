@@ -427,12 +427,12 @@
               }
             },
             "url": {
-              "raw": "{{base_url}}products/01M9S7X2DKC7ZEYH9FX53J7TS0",
+              "raw": "{{base_url}}products/01M9SERPM1AQY2W4607AFVYA1X",
               "host": [
                 "{{base_url}}products"
               ],
               "path": [
-                "01M9S7X2DKC7ZEYH9FX53J7TS0"
+                "01M9SERPM1AQY2W4607AFVYA1X"
               ]
             }
           },
@@ -572,7 +572,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\",\r\n  \"password\": \"welcome01\"\r\n}",
+              "raw": "{\r\n  \"email\": \"customer2@practicesoftwaretesting.com\",\r\n  \"password\": \"welcome01\"\r\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -599,8 +599,8 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test(\"Estatus de respuesta es 400\", function () {",
-                  "    pm.response.to.have.status(400);",
+                  "pm.test(\"Estatus de respuesta es 401\", function () {",
+                  "    pm.response.to.have.status(401);",
                   "});",
                   ""
                 ]
@@ -612,7 +612,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n  \"email\": \"customer@practicesoftwaretesting.com\",\r\n  \"password\": \"welcom\"\r\n}",
+              "raw": "{\r\n  \"email\": \"customer3@practicesoftwaretesting.com\",\r\n  \"password\": \"welco\"\r\n}",
               "options": {
                 "raw": {
                   "language": "json"

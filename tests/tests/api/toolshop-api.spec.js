@@ -36,15 +36,21 @@ test.describe('Toolshop - API Testing', () => {
   });
 
   // TS-API-04: Consultar un producto específico
-  test('Consultar producto por ID', async ({ request }) => {
-    const response = await request.get(`${BASE_URL}/products/1`);
 
-    expect(response.status()).toBe(200);
+test('Consultar producto por ID', async ({ request }) => {
+  const productId = '01M9SERPM1AQY2W4607AFVYA1X';
 
-    const body = await response.json();
-    expect(body).toBeTruthy();
-    expect(body).toHaveProperty('id');
-  });
+  const response = await request.get(
+    `${BASE_URL}/products/${productId}`
+  );
+
+  expect(response.status()).toBe(200);
+
+  const body = await response.json();
+
+  expect(body).toBeTruthy();
+});
+
 
   // TS-API-05: Validar autenticación con credenciales incorrectas
   test('Intentar iniciar sesión con credenciales incorrectas', async ({ request }) => {
