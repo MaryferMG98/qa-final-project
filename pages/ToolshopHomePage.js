@@ -3,7 +3,7 @@ export class ToolshopHomePage {
 
   constructor(page) {
     this.page = page;
-    this.productCards = page.locator('[data-testid^="product-"]');
+    this.productCards = page.locator('a[data-test^="product-"]');
   }
 
   async open() {
