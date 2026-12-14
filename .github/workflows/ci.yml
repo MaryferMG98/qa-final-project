@@ -1,0 +1,97 @@
+
+name: QA Automation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  automation-tests:
+    runs-on: ubuntu-latest
+
+    env:
+      TESTYARD_SANDBOX_ID: ${{ vars.TESTYARD_SANDBOX_ID }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      - name: Create reports folder
+        run: mkdir -p reports
+
+      - name: Run Newman - TestYard API
+        id: newman_testyard
+        continue-on-error: true
+        run: |
+          npx newman run \
+            postman/collections/api-tests.postman_collection.json \
+            --folder "TestYard API" \
+            --env-var "base_url=https://testyard.onrender.com" \
+            --env-var "sandbox_id=${TESTYARD_SANDBOX_ID}" \
+            --reporters cli,junit \
+            --reporter-junit-export reports/newman-testyard.xml
+
+      - name: Run Newman - Toolshop API
+        id: newman_toolshop
+        continue-on-error: true
+        run: |
+          npx newman run \
+            postman/collections/api-tests.postman_collection.json \
+            --folder "Toolshop API" \
+            --env-var "base_url=https://api.practicesoftwaretesting.com" \
+            --reporters cli,junit \
+            --reporter-junit-export reports/newman-toolshop.xml
+
+      - name: Run Playwright API Tests
+        id: playwright_api
+        continue-on-error: true
+        run: npx playwright test tests/tests/api
+
+      - name: Run Playwright UI Tests
+        id: playwright_ui
+        continue-on-error: true
+        run: npx playwright test tests/tests/ui
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-test-reports
+          path: |
+            reports/
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Check test results
+        if: always()
+        env:
+          NEWMAN_TESTYARD: ${{ steps.newman_testyard.outcome }}
+          NEWMAN_TOOLSHOP: ${{ steps.newman_toolshop.outcome }}
+          PLAYWRIGHT_API: ${{ steps.playwright_api.outcome }}
+          PLAYWRIGHT_UI: ${{ steps.playwright_ui.outcome }}
+        run: |
+          if [ "$NEWMAN_TESTYARD" != "success" ] || \
+             [ "$NEWMAN_TOOLSHOP" != "success" ] || \
+             [ "$PLAYWRIGHT_API" != "success" ] || \
+             [ "$PLAYWRIGHT_UI" != "success" ]; then
+            echo "One or more test suites failed."
+            exit 1
+          fi
+
+          echo "All test suites passed."
